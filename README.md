@@ -22,9 +22,8 @@
 
 Urządzenia IoT zbierają dane z czujników (temperatura, wilgotność, ruch, zużycie energii) i zwykle pracują bez nadzoru człowieka. Są małe, tanie i często słabo zabezpieczone, więc nietypowe odczyty trzeba wykrywać automatycznie.
 
-**Cel:** sprawdzić, czy metody sztucznej inteligencji wykrywają anomalie lepiej niż zwykłe progi statystyczne i ile fałszywych alarmów za to płacą.
+**Cel:** sprawdzić, czy metody sztucznej inteligencji wykrywają anomalie lepiej niż zwykłe progi statystyczne i ile fałszywych alarmów generują.
 
-Pełne sprawozdanie końcowe znajduje się w pliku [RAPORT_KONCOWY.md](RAPORT_KONCOWY.md).
 
 ## 📁 Struktura projektu
 
