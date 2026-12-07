@@ -1,0 +1,5 @@
+Metoda,Accuracy,Precision,Recall,F1-score,TP,Fałszywe alarmy (FP),Przeoczone (FN),FPR [%],Czas treningu [ms],Czas predykcji [ms]
+Z-score,0.9049,0.3478,0.1212,0.1798,8,15,58,2.14,0.0,0.57
+Naiwny Bayes,0.9479,0.7321,0.6212,0.6721,41,15,25,2.14,1.61,1.93
+Random Forest,0.9505,0.9667,0.4394,0.6042,29,1,37,0.14,254.88,19.64
+Sieć neuronowa,0.9427,1.0,0.3333,0.5,22,0,44,0.0,705.57,2.55

@@ -1,0 +1,5 @@
+Metoda,punktowa,kontekstowa,zbiorowa,dryf
+Z-score,1.0,0.5,0.0,0.0
+Naiwny Bayes,1.0,1.0,1.0,0.375
+Random Forest,0.75,1.0,0.0,0.45
+Sieć neuronowa,0.75,1.0,0.0,0.275
